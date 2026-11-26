@@ -41,8 +41,8 @@
 
 - Full experiment cost is high.
 - The available 50-game match-up samples are small.
-- The PvAI UI is not yet connected to the headless agents.
+- PvAI is implemented; interactive playtesting remains recommended.
 - GA and random-search results can be noisy.
 - H3 failed: the corrected paired run gave AI 3 19 wins and 31 losses against AI 1, a 38% win-score rate. This is below the planned >50% threshold, and the paired permutation test was not significant (`p = 0.179028`). H3 is therefore not supported; report it as a negative result.
 - Full H3 failure evidence and possible causes are documented in `docs/H3_FAILURE_REPORT.md`. The report separates confirmed observations from unproven hypotheses.
-- The complete audit is recorded in `docs/PROJECT_ISSUES.md`.
+- The current verified status is in `docs/PROJECT_ISSUES.md`; the earlier detailed audit is preserved in `docs/PROJECT_ISSUES_AUDIT.md`.

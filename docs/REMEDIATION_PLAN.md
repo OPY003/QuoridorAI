@@ -1,5 +1,7 @@
 # QuoriGen AI: Remediation Plan
 
+> Historical remediation plan. Its findings describe an earlier project state; see [PROJECT_ISSUES.md](PROJECT_ISSUES.md) for the current verified status.
+
 **Based on:** `PROJECT_ISSUES.md`, `FINAL_CHECKLIST.md`, `H3_FAILURE_REPORT.md`, `RESULTS_SECTION_DRAFT.md`, `SUCCESS_CRITERIA.md`, `traceability.md`, `AI_ASSISTANCE_DECLARATION.md`.
 
 ## 0. What this plan is, and what it is not
